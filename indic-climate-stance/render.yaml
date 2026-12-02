@@ -1,0 +1,16 @@
+# Render blueprint. NOTE: the 3-model ensemble needs about 4 GB RAM, so it needs a paid
+# instance (standard 2 GB is too small, use pro 4 GB). The free 512 MB instance only fits
+# a single model, see README ("Deploy").
+services:
+  - type: web
+    name: indic-climate-stance
+    runtime: docker
+    plan: pro
+    healthCheckPath: /health
+    envVars:
+      - key: MODEL_REPO
+        value: YOUR_HF_USERNAME/indic-climate-stance
+      - key: HF_TOKEN
+        sync: false
+      - key: GROUP_ID
+        value: YOUR_GROUP_ID
