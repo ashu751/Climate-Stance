@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-models/
-out/
-.env
-input.csv
-output_*.csv
-.ipynb_checkpoints/
